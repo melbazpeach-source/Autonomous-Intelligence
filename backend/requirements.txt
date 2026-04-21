@@ -1,22 +1,22 @@
 # Core
-Flask==2.0.3
-Flask-Cors==3.0.10
+Flask==3.1.3
+Flask-Cors==6.0.0
 mysql-connector-python
 flask-jwt-extended==4.4.4
 python-dateutil
 bcrypt==4.0.1
 boto3
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 flask_mail
 redis
-Werkzeug==2.2.2
+Werkzeug==3.1.6
 
 # ML/AI
 numpy==1.24.3
 pydantic>=2.6,<3
 pydantic-settings>=2.2,<3
-transformers==4.40.1
-torch==2.2.2
+transformers==5.0.0rc3
+torch==2.8.0
 sentence-transformers>=2.2.2
 ray>=2.9.0
 
